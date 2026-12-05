@@ -120,12 +120,6 @@ tests/           Acceptance tests and recorded results
 
 </details>
 
-## Academic context
-
-Prepared for **Faiz Alam**, roll **2300321540081**, **ABESEC**, **Fourth Year**. The requested submission date is **5 December 2027**. The supplied template's 2025–26 academic-year label remains documented for mentor confirmation.
-
-Before submission, add the mentor's name, complete the native app checklist and personally review and sign the [ethical compliance declaration](documentation/Ethical_Compliance_Declaration_Faiz_Alam.pdf). AI assistance is disclosed in the report and synopsis.
-
 This is a student assignment project; the repository does not imply company endorsement. Original source materials and artwork retain their respective rights; see [usage and provenance](USAGE.md).
 
 ---
