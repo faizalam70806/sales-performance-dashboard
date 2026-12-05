@@ -1,0 +1,10 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.mp4 binary
+*.db binary
+*.ipynb linguist-documentation
+powerbi/** linguist-generated

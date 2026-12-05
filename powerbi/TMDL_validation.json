@@ -1,0 +1,10 @@
+{
+  "validator": "Microsoft.AnalysisServices.Tabular.TmdlSerializer",
+  "packageVersion": "19.118.3",
+  "status": "PASS",
+  "database": "SalesPerformance",
+  "tables": 6,
+  "relationships": 5,
+  "measures": 19,
+  "scope": "TMSL metadata deserialization, TMDL serialization and deserialization; no engine execution"
+}

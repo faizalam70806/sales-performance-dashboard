@@ -1,0 +1,210 @@
+/// One source row per reported sales record. No transaction or invoice identifier supplied.
+table FactSales
+	lineageTag: db30b7c1-6104-5003-93e0-3a61422d7c1e
+
+	/// Reported revenue from source; currency unit unspecified (CU).
+	measure 'Total Revenue' = SUM(FactSales[Revenue])
+		formatString: #,0.00;(#,0.00);0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: 766e7576-565c-5327-b69a-70eb1ea3c52f
+
+	/// Assumes the supplied target is additive at source-row grain; confirm with mentor.
+	measure 'Total Target' = SUM(FactSales[Target])
+		formatString: #,0.00;(#,0.00);0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: bedafaae-9484-52b7-b4ed-cadf06440ebc
+
+	/// Positive means revenue exceeds the supplied target.
+	measure 'Revenue Variance' = [Total Revenue] - [Total Target]
+		formatString: #,0.00;(#,0.00);0.00
+		displayFolder: 01 Core KPIs
+		lineageTag: 7937719f-1f73-5fd8-92ad-e3c35f17bfcc
+
+	/// Ratio of summed revenue to summed target, never average row attainment.
+	measure 'Target Attainment %' = DIVIDE([Total Revenue], [Total Target])
+		formatString: 0.00%
+		displayFolder: 01 Core KPIs
+		lineageTag: c3a105da-3e5f-5a5f-978a-43b637f271be
+
+	/// Total units in the current filter context.
+	measure 'Units Sold' = SUM(FactSales[Units Sold])
+		formatString: #,0
+		displayFolder: 01 Core KPIs
+		lineageTag: ef1838ad-f060-5300-a5b6-3aed38540eba
+
+	/// Source sales records, not distinct orders; no order ID is supplied.
+	measure 'Sales Records' = COUNTROWS(FactSales)
+		formatString: #,0
+		displayFolder: 01 Core KPIs
+		lineageTag: a5641579-fe7f-5186-a9c4-95f515643b06
+
+	/// Unweighted mean of recorded percentage points, divided by 100 for display.
+	measure 'Average Discount %' = DIVIDE(AVERAGE(FactSales[Discount Pct]), 100)
+		formatString: 0.00%
+		displayFolder: 02 Product and Discount
+		lineageTag: ea20caaf-41e0-51f6-b4c5-df867cc83e91
+
+	/// Recorded discount weighted by supplied revenue; descriptive only.
+	measure 'Revenue Weighted Discount %' = DIVIDE(SUMX(FactSales, FactSales[Revenue] * FactSales[Discount Pct]), [Total Revenue] * 100)
+		formatString: 0.00%
+		displayFolder: 02 Product and Discount
+		lineageTag: 01d98507-5311-580b-a49d-6979d4af5b7d
+
+	/// Revenue/units, not an unweighted average of unit price.
+	measure 'Revenue per Unit' = DIVIDE([Total Revenue], [Units Sold])
+		formatString: #,0.00;(#,0.00);0.00
+		displayFolder: 02 Product and Discount
+		lineageTag: a5b741d9-401b-51d4-8935-89466488107f
+
+	/// Share within the selected category and product population, preserving date, rep and region filters.
+	measure 'Revenue Share %' = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALLSELECTED(DimCategory[Category]), ALLSELECTED(DimProduct[Product ID])))
+		formatString: 0.00%
+		displayFolder: 02 Product and Discount
+		lineageTag: ee52d817-eeba-520c-95b6-afdcdc0ea8f7
+
+	/// Dense revenue rank over selected reps, retaining other filters.
+	measure 'Rep Revenue Rank' = RANKX(ALLSELECTED(DimRep[Sales Rep]), [Total Revenue], , DESC, DENSE)
+		formatString: 0
+		displayFolder: 03 Rep Performance
+		lineageTag: fba0dca5-4e8e-5811-8937-13a4da380b83
+
+	/// Count of rows with revenue at least target; relies on row-level target assumption.
+	measure 'Records at or Above Target' = COUNTROWS(FILTER(FactSales, FactSales[Revenue] >= FactSales[Target]))
+		formatString: #,0
+		displayFolder: 03 Rep Performance
+		lineageTag: b0c2cdf3-435b-5dde-91f6-02f7f3983853
+
+	/// Share of source records meeting target; different from aggregate attainment.
+	measure 'Record Target Hit Rate %' = DIVIDE([Records at or Above Target], [Sales Records])
+		formatString: 0.00%
+		displayFolder: 03 Rep Performance
+		lineageTag: 56dcbed5-c914-55c1-8c00-0af5ed7be71e
+
+	/// First source date in current filter context.
+	measure 'First Sale Date' = MIN(FactSales[Date])
+		formatString: dd MMM yyyy
+		displayFolder: 04 Data Coverage
+		lineageTag: 802275d1-255c-55f8-b196-1aaf2ab1e296
+
+	/// Last source date in current filter context.
+	measure 'Last Sale Date' = MAX(FactSales[Date])
+		formatString: dd MMM yyyy
+		displayFolder: 04 Data Coverage
+		lineageTag: 1299bcd1-6e5f-57e6-8379-71c4d638d43b
+
+	/// Distinct dates with recorded sales; not total calendar days.
+	measure 'Observed Sales Days' = DISTINCTCOUNT(FactSales[Date])
+		formatString: #,0
+		displayFolder: 04 Data Coverage
+		lineageTag: d56f8a61-f5c0-5d90-9b81-6a5521eab8b7
+
+	/// Distinct products in the current context.
+	measure 'Products Sold' = DISTINCTCOUNT(FactSales[Product ID])
+		formatString: #,0
+		displayFolder: 04 Data Coverage
+		lineageTag: bfc36887-ee51-5e1e-a3ff-0ee804327de4
+
+	/// Distinct anonymized rep IDs with records in current context.
+	measure 'Active Reps' = DISTINCTCOUNT(FactSales[Sales Rep])
+		formatString: #,0
+		displayFolder: 04 Data Coverage
+		lineageTag: 950f82f7-551e-5eb8-be43-54ae37c5a689
+
+	/// Expected 0 for this input. Revenue matches units times price; do not subtract discount again.
+	measure 'Revenue Reconciliation Difference' = SUMX(FactSales, FactSales[Revenue] - FactSales[Units Sold] * FactSales[Unit Price])
+		formatString: #,0.00;(#,0.00);0.00
+		displayFolder: 05 Data Quality
+		lineageTag: 42b107b2-c62d-5e6f-bcd2-705e080a9e18
+
+	column 'Source Row ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ea517e8-0e8d-51c0-bdf9-e9ad517eb57e
+		summarizeBy: none
+		sourceColumn: Source Row ID
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 3341150a-96f9-518b-939c-35c3d4731e05
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Region
+		dataType: string
+		isHidden
+		lineageTag: 65ba4e70-87b1-552d-9c0a-20d4d242b091
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'Sales Rep'
+		dataType: string
+		isHidden
+		lineageTag: ab14eafb-ba83-5fde-93d2-1650154bd247
+		summarizeBy: none
+		sourceColumn: Sales Rep
+
+	column 'Product ID'
+		dataType: string
+		isHidden
+		lineageTag: 45803b09-c2a5-5220-a74d-c8566e6f858e
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	column Category
+		dataType: string
+		isHidden
+		lineageTag: 87f689e7-1e5b-554e-a6e5-37d3612f46e0
+		summarizeBy: none
+		sourceColumn: Category
+
+	column 'Units Sold'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 4675ebf2-5cc0-5002-b1e8-3ebe34445fa4
+		summarizeBy: none
+		sourceColumn: Units Sold
+
+	column 'Unit Price'
+		dataType: decimal
+		isHidden
+		formatString: #,0.00;(#,0.00);0.00
+		lineageTag: 7681d236-b693-5a2c-8b11-f272689f8397
+		summarizeBy: none
+		sourceColumn: Unit Price
+
+	column Revenue
+		dataType: decimal
+		isHidden
+		formatString: #,0.00;(#,0.00);0.00
+		lineageTag: 4f552368-8860-5f4b-8828-60683c03780b
+		summarizeBy: none
+		sourceColumn: Revenue
+
+	column Target
+		dataType: decimal
+		isHidden
+		formatString: #,0.00;(#,0.00);0.00
+		lineageTag: 5f969e9e-38f0-5630-84cf-cbb9ef7c2b01
+		summarizeBy: none
+		sourceColumn: Target
+
+	column 'Discount Pct'
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: 8bb174be-6455-540c-868f-c1a7e1ab2a6e
+		summarizeBy: none
+		sourceColumn: Discount Pct
+
+	partition FactSales = m
+		mode: import
+		source =
+				let
+				    Source = SalesSource,
+				    Renamed = Table.RenameColumns(Source, {{"date", "Date"}, {"region", "Region"}, {"sales_rep", "Sales Rep"}, {"product_id", "Product ID"}, {"category", "Category"}, {"units_sold", "Units Sold"}, {"unit_price", "Unit Price"}, {"revenue", "Revenue"}, {"target", "Target"}, {"discount_pct", "Discount Pct"}, {"source_row_id", "Source Row ID"}})
+				in
+				    Renamed
+

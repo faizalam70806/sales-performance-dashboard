@@ -1,0 +1,3 @@
+90-second captioned MP4 walkthrough, 1280 x 720, 25 fps, no audio.
+Uses exported project charts and architecture; not a screen recording of native Excel or Power BI.
+For an interaction demo, follow Demo_Script.txt and record the real applications on Windows.

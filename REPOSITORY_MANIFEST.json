@@ -1,0 +1,799 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 165,
+      "sha256": "09e07a806b8e1ca134fd56893461ffee5cb1284d2d88b7b611db66ad38551438"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 121,
+      "sha256": "5739c042ad1820ac7be7159f5cc100550784ab343e08c54abbe50a744eb0d9aa"
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 30820,
+      "sha256": "a3257c73c68622914fdda27c20222bfc425d46c7f3c978e2cc502f9ec7cc0a7d"
+    },
+    {
+      "path": "Native_App_Checklist.txt",
+      "bytes": 1478,
+      "sha256": "680d35ff4ad1e4b015694c9f6ccdad328a7167a8f5e260edbabcbddbb762cac0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7766,
+      "sha256": "b4ac8ab1891b152a9da8fb57e213dd324f6f685d551a9c452c748efb1f47e682"
+    },
+    {
+      "path": "START_HERE.txt",
+      "bytes": 3342,
+      "sha256": "4ebd7e59007bdaeb0f6818250191cc2e4962d420632ecc3d0c0669e107b2823d"
+    },
+    {
+      "path": "USAGE.md",
+      "bytes": 1025,
+      "sha256": "8d72ef4acfefaa5e58d35d6f8c7a3946ba50e350ebc8c4169bc5bb80d12865c3"
+    },
+    {
+      "path": "analysis/README.txt",
+      "bytes": 4106,
+      "sha256": "a91be4cf72dc1057b317e6d3383fcad2d2d53b23735f9af6e6b4a03a5d60f948"
+    },
+    {
+      "path": "analysis/Sales_EDA.ipynb",
+      "bytes": 488017,
+      "sha256": "e0cdb52ffb165fbc2e1aee0c43c0730550895ffdf5c4c0a3ac15f12cd6d14ca7"
+    },
+    {
+      "path": "analysis/analyze.py",
+      "bytes": 15010,
+      "sha256": "20220f212e55730dd38b46423ecc9907f894c48bea61cf43275ee97ee1eb15bf"
+    },
+    {
+      "path": "analysis/build_notebook.py",
+      "bytes": 8136,
+      "sha256": "86ae4cc007b3c64a4e73e9ebe6d3941f0c3ebdfe8cef1bb18246a210fed30b24"
+    },
+    {
+      "path": "analysis/charting.py",
+      "bytes": 7879,
+      "sha256": "378a64234068434c12fdc8c030abc4762f505b6108e97fb00ef3bdf727a44f5a"
+    },
+    {
+      "path": "analysis/charts/01_monthly_revenue_target.png",
+      "bytes": 50405,
+      "sha256": "3beace67dd6f692744ca0c5c84d091310ca86af0680f37c97e7d10d9329bc63c"
+    },
+    {
+      "path": "analysis/charts/02_region_revenue.png",
+      "bytes": 49028,
+      "sha256": "d152e19f83fa85050d087ba486e3057d1e68bec133627816c8a27e87508faca1"
+    },
+    {
+      "path": "analysis/charts/03_category_mix.png",
+      "bytes": 49847,
+      "sha256": "da09087c783badda6a82b29978e0af183b9747a2ae6377f2bf32ec5af2ea3ac6"
+    },
+    {
+      "path": "analysis/charts/04_rep_attainment.png",
+      "bytes": 95922,
+      "sha256": "375b0aa5f6c1d1d9832d21dd2b48ea1f079808eb7b5c53532dc9661141be46cd"
+    },
+    {
+      "path": "analysis/charts/05_discount_units.png",
+      "bytes": 56887,
+      "sha256": "cc9197a77b0bb5d9d76b10abb664825bd2d7024e2ccc9f3e1f5dedb8ec3d0712"
+    },
+    {
+      "path": "analysis/charts/06_daily_revenue.png",
+      "bytes": 53082,
+      "sha256": "d9bd27829e8f86228745dbd5b5993aa6f0e3aa393104ae6bf7eb3cb59a96c4ba"
+    },
+    {
+      "path": "analysis/metrics.json",
+      "bytes": 889,
+      "sha256": "b4730cd561a6e40c4e84d2b6f74c1177f851ae218260aae913d0d4e6145d0dda"
+    },
+    {
+      "path": "analysis/profile.json",
+      "bytes": 4155,
+      "sha256": "bbc1e79bf10e0f6a6a7cdcd50cf60940e38fd28a8fc84cf6ba58c6aeae594e25"
+    },
+    {
+      "path": "analysis/requirements.txt",
+      "bytes": 42,
+      "sha256": "7ff93063c9731268667a3de1d5ae83e29296e8444dee94bac59f270c96030ece"
+    },
+    {
+      "path": "analysis/summaries/category.csv",
+      "bytes": 504,
+      "sha256": "c1eeccb29e7f845595182a6878562fbd307800e890104590ec87298eb895c420"
+    },
+    {
+      "path": "analysis/summaries/daily.csv",
+      "bytes": 8796,
+      "sha256": "78f05238667780e3e874b55d8cb880f9dc1fd257da0c3848bde76700f4deb5e7"
+    },
+    {
+      "path": "analysis/summaries/monthly.csv",
+      "bytes": 694,
+      "sha256": "ec99c4161586d312254f6ea82f35e5072218c17e9429c23c01b52e9345225f5f"
+    },
+    {
+      "path": "analysis/summaries/product_id.csv",
+      "bytes": 4573,
+      "sha256": "d8ab7bdb9ea081e8c55d5c948a00d26755507c1bea876cb53d5b448d1f1867f0"
+    },
+    {
+      "path": "analysis/summaries/region.csv",
+      "bytes": 592,
+      "sha256": "d98946609fc3729d0d5baa25151e59931fed1b7b5332d1f089bdfbe89662eda9"
+    },
+    {
+      "path": "analysis/summaries/sales_rep.csv",
+      "bytes": 1974,
+      "sha256": "1cdd4cf3db0dea99ba6894c511298906f40839e6af3be21bf87e19073293934c"
+    },
+    {
+      "path": "analysis/summaries.json",
+      "bytes": 54404,
+      "sha256": "95fe311a8e83409f7ca29525cfdcd6e12aeea9f56f98eddab8437a11ad98b3a5"
+    },
+    {
+      "path": "analysis/validation_report.json",
+      "bytes": 701,
+      "sha256": "68095c0b782595b863834f3064965f3c82002848a7b6792e715f0739eaf0ff1a"
+    },
+    {
+      "path": "assets/Architecture_DFD_and_Blocks.png",
+      "bytes": 93858,
+      "sha256": "42f64d33b6089a72e4ab3eb2e3468069f64122cf235d2ca5100038fa99e96e99"
+    },
+    {
+      "path": "assets/project-title.svg",
+      "bytes": 591,
+      "sha256": "b042a6b1df9e8a5a505ff647ec99ebc23aff10192399c95a9be7bee4a0610065"
+    },
+    {
+      "path": "dashboard/Dashboard_Preview.png",
+      "bytes": 130702,
+      "sha256": "3c876a4d43516fd94f65eec96142e1d53e69e29ee4372b890d7aa74eaf385225"
+    },
+    {
+      "path": "dashboard/README.txt",
+      "bytes": 1801,
+      "sha256": "db2d015666c38f27a9c26565d03f56f4a5cacab6b82bb21c85dff239ad5a0ce6"
+    },
+    {
+      "path": "dashboard/Sales_Performance_Dashboard.xlsx",
+      "bytes": 85790,
+      "sha256": "246b873b2d4ac470f61edc9799acf297167b62b70bdfa79c00bb89ca666dfe83"
+    },
+    {
+      "path": "dashboard/workbook_validation.json",
+      "bytes": 4553,
+      "sha256": "90d752b26efa5a0c849478beb00e3b396641d20d0fb4bdfbc633236c2c56f414"
+    },
+    {
+      "path": "data/PROVENANCE.txt",
+      "bytes": 1060,
+      "sha256": "1b5701f9cd860a50b85737e1b20e8cb87ae40f3d096d7437787c6c19bfb96e9f"
+    },
+    {
+      "path": "data/data_dictionary.csv",
+      "bytes": 1978,
+      "sha256": "9742f760a336c77db106f61768b237dbae9cf84cf60e73663f2f2c68e3cdcbc1"
+    },
+    {
+      "path": "data/dataset.csv",
+      "bytes": 35900,
+      "sha256": "93eb67b7e3e78874db7cdb70f37ae7748cffde3c283c74ada657001fa6677b87"
+    },
+    {
+      "path": "data/enriched_data_dictionary.csv",
+      "bytes": 2840,
+      "sha256": "e628ac66666507670c7be78bc7265ce825d0bd8ba61862ff4dbcf483ebbcc082"
+    },
+    {
+      "path": "data/sales_enriched.csv",
+      "bytes": 59384,
+      "sha256": "a0383f1a3de40e3b246c826182ba1ce06876a2dc909e31bcb0be9a70a73d83ff"
+    },
+    {
+      "path": "data/source_dataset.csv",
+      "bytes": 36401,
+      "sha256": "464a6340940e11cb02ed1cafe6fcc43a2f5c59fef2fa37f983dc61d1fae5a2fb"
+    },
+    {
+      "path": "demo/Demo_Script.txt",
+      "bytes": 2105,
+      "sha256": "7af5f464cb206ed9395b080db0984a282c1f01653d1eaa02ce3649c5bbef998b"
+    },
+    {
+      "path": "demo/Project_Demo_90_seconds.mp4",
+      "bytes": 863921,
+      "sha256": "53ee71bf79e219a955ddddec360a90b24f7cf4ca34f3fb8384b09dff5f40a920"
+    },
+    {
+      "path": "demo/Video_Notes.txt",
+      "bytes": 259,
+      "sha256": "2535ff1166f14b674a608921a94546821f9a2fcd62cd0d00926fb4c0c34fbc3c"
+    },
+    {
+      "path": "demo/Viva_Questions_and_Answers.txt",
+      "bytes": 3028,
+      "sha256": "b9dbc7754d8ef4939637fbf4724ec015bb0d435c14b0a5daf5f49e73ef5ff7ec"
+    },
+    {
+      "path": "documentation/Ethical_Compliance_Declaration_Faiz_Alam.docx",
+      "bytes": 38022,
+      "sha256": "ef2885da9173c42316e302a610e375f1052d40861cbdf9dfb7962a29fded8fce"
+    },
+    {
+      "path": "documentation/Ethical_Compliance_Declaration_Faiz_Alam.pdf",
+      "bytes": 78142,
+      "sha256": "917e63e1e7c2e5a741410bb9b3613c9f9fe24b8ba29f5c51e055f8b132aa04d6"
+    },
+    {
+      "path": "documentation/Project_Poster_Faiz_Alam.pdf",
+      "bytes": 227061,
+      "sha256": "26115d7e5bb5e272037ba1167529cc4fa5a8a61af7c5db869543aa3933339b2c"
+    },
+    {
+      "path": "documentation/Project_Report_Faiz_Alam_2300321540081.docx",
+      "bytes": 339604,
+      "sha256": "e2d691bbb3d8e5b2de3ae86cdd261edef08206d468033732a106da091a93950e"
+    },
+    {
+      "path": "documentation/Project_Report_Faiz_Alam_2300321540081.pdf",
+      "bytes": 622518,
+      "sha256": "aef27b721ab47dbe1cd5e6df2d11bf1847deb0320dba5dcffa9b186e203a01cb"
+    },
+    {
+      "path": "documentation/Project_Synopsis_Faiz_Alam_2300321540081.docx",
+      "bytes": 131825,
+      "sha256": "96be4830487b7c2798e3489772c25babe38df0d7340e3ab49b33940078d07dd4"
+    },
+    {
+      "path": "documentation/Project_Synopsis_Faiz_Alam_2300321540081.pdf",
+      "bytes": 256894,
+      "sha256": "6c194a1e59e750c605304b65f79676026dc5f889004e51a5b35d3e65a62e0fba"
+    },
+    {
+      "path": "original_files/Project_Brief.docx",
+      "bytes": 48646,
+      "sha256": "2ecc55c73b46ecdbb35123dee61abd5f6b20fc99cf5172e4ae526541d9976ff1"
+    },
+    {
+      "path": "original_files/Project_Synopsis_Template.docx",
+      "bytes": 48524,
+      "sha256": "1881c821e47b0c548b67f8fb37d0a4abd4422e0fbac2ae1fe84fb1a2d88fa20f"
+    },
+    {
+      "path": "original_files/data_dictionary.csv",
+      "bytes": 1059,
+      "sha256": "a3b701f8f10817d9f5c0885c5dcc6297f06ac58c88a540876a3ac3fdb6f5b917"
+    },
+    {
+      "path": "powerbi/DAX_Measures.dax",
+      "bytes": 2866,
+      "sha256": "b659aaaada00cb3791a340f50b87be9d117bcc7aa3b671262d992cf829ca19e7"
+    },
+    {
+      "path": "powerbi/PBIR_validation.json",
+      "bytes": 190,
+      "sha256": "e3343c52764a1e9eb514d85b6b1f4b5621dbc32fcb51b0ae8c19d12403be6ae5"
+    },
+    {
+      "path": "powerbi/PBISM_validation.json",
+      "bytes": 161,
+      "sha256": "207665ea27dc6f46ac1e9202263ed660b3e42a3e5e7d48df6f3b34bbf8b5dfb3"
+    },
+    {
+      "path": "powerbi/Power_Query/DataFolder.m",
+      "bytes": 109,
+      "sha256": "debe79b9d99c6fc1e81ad2aeff2c94af28fbd6692b9592b857b03a9b03050155"
+    },
+    {
+      "path": "powerbi/Power_Query/DimCategory.m",
+      "bytes": 253,
+      "sha256": "e4a0248b56ae8fad8bf32b027a9e486c6f17b6045715ee98885f1829494c920e"
+    },
+    {
+      "path": "powerbi/Power_Query/DimDate.m",
+      "bytes": 1229,
+      "sha256": "587224d6b85f765cc47baff0727315a40c7c063b297343fd67760d5fa37ae145"
+    },
+    {
+      "path": "powerbi/Power_Query/DimProduct.m",
+      "bytes": 261,
+      "sha256": "bc6e166da906041e306f287e2476e0879fe3cd039622232c4bbcf0fa3d77d78d"
+    },
+    {
+      "path": "powerbi/Power_Query/DimRegion.m",
+      "bytes": 245,
+      "sha256": "39eeb0f076cdc2bc4a15ac62aba0c39c660a81a92bef4d99f1c0c16eba1ed6c4"
+    },
+    {
+      "path": "powerbi/Power_Query/DimRep.m",
+      "bytes": 257,
+      "sha256": "53c62390b255f502acf545bb52b9a9187a032f23775823ef8469f075aafed31d"
+    },
+    {
+      "path": "powerbi/Power_Query/FactSales.m",
+      "bytes": 389,
+      "sha256": "efd4e74589806797d1c788a556771d99d134168e42e6ca901a49154dedef3a39"
+    },
+    {
+      "path": "powerbi/Power_Query/SalesSource.m",
+      "bytes": 1670,
+      "sha256": "3ce33716b2cd8e13328c451f2cb3d1a611bf38f85c1993f6e21345b78023343f"
+    },
+    {
+      "path": "powerbi/README.md",
+      "bytes": 8903,
+      "sha256": "353ccbea6562be73e840bfeb111d0fd11ca86b26be29e7245649ec08adbf2125"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/.platform",
+      "bytes": 301,
+      "sha256": "78b068667e155fde897906c812faf2d2e90e68086b03edcd965c1baa0614c7c2"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/StaticResources/RegisteredResources/SalesTheme-19d62e3c.json",
+      "bytes": 471,
+      "sha256": "c3b53d51822f514dfeade068017cb3658c0a82843996c9cdf3c5abbc69baf0b0"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU10.json",
+      "bytes": 95297,
+      "sha256": "69f0d6a8cbd5716460606bc7b2cac93f006050c0b1f65638e511788d1229296d"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/page.json",
+      "bytes": 750,
+      "sha256": "c13babf24161fd1d09af1cbf1334988edad04c049cccff0444b3d8c902284f21"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/0e2c100c4068444822d4/visual.json",
+      "bytes": 2411,
+      "sha256": "d0f979c085b81c7d8c077bc4a4bd1d8f029026b1aece8ed6e77992351ed4ed94"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/101f08c98f827f40a3f4/visual.json",
+      "bytes": 5008,
+      "sha256": "f43d45b9fdc993002a93001db6dbc1674e2f2d10f838652cc9388ab89b2aecee"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/12f7347c78fb9713b3b0/visual.json",
+      "bytes": 3870,
+      "sha256": "3c68fdaefabab13b6812a38c891ccd3922ee99cf4bff22a9fb06bba2cc3abbe3"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/212fe040a8b194155149/visual.json",
+      "bytes": 3876,
+      "sha256": "1159c37bbe5def6c23784e96c5529e0b218947b6725771ddd7f745f0ff8dae7c"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/2872697b22978f588a92/visual.json",
+      "bytes": 2441,
+      "sha256": "72e83dec6a99462dcff59b157870180eeb20034ca22f0d35c3d754e172de7ac7"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/43b33778e9d806bfc95a/visual.json",
+      "bytes": 4951,
+      "sha256": "fab7559fcb51fe79898364e986c5990ef890e6389e95f0ce860abca880891891"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/49a93258cd263ca738d3/visual.json",
+      "bytes": 2342,
+      "sha256": "1588e7164aeff7b51738c5fd708ab186e3298ec9ebfac956506469057c943c99"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/4fa787e873ae89121ebc/visual.json",
+      "bytes": 3881,
+      "sha256": "dd66b8c4b8a3aeb0cc62acde1def022f7a6ce7d47e8b66c94dba15ef7bd30867"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/5eead60fd2d82baef11c/visual.json",
+      "bytes": 4952,
+      "sha256": "bbe2a2bc11979b1ba7f1fa23f2707dcfd072be1679185757936c19eb9aa7bdd5"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/830688b09923db7d38a5/visual.json",
+      "bytes": 2560,
+      "sha256": "99282ec70183ec9f8d842c9c8c37d88896687b3db725b4cbb9e963b83419f7ea"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/cc7f3e290b77cf13500b/visual.json",
+      "bytes": 3882,
+      "sha256": "e210e8181b030c095512180bbfd20f190594fc589f09480d3b0056d62771e1a3"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/d89b92d7d4efc9c55d67/visual.json",
+      "bytes": 4945,
+      "sha256": "7cab25a20b01dd826f768325c9dfab4256ccb57b91745cf4151c13e3e265f840"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/03f913bc4b7cea1da956/visuals/e1c4c09e21bea2324502/visual.json",
+      "bytes": 8390,
+      "sha256": "24f0edea6a3d0af6bbe1ad7ce838e842722a476ba46919027e73f47273091062"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/page.json",
+      "bytes": 755,
+      "sha256": "9de1e011924ac68ab71cc6c3d9f18f8f75155b7d459c814ec13f10a56996aeed"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/1bb1a6c2469721bad0d9/visual.json",
+      "bytes": 3881,
+      "sha256": "39fe4153569aebf3ed5e506041e2c5744a25495851ced900d849d55c2bdaaa71"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/30118ccaac910d96878f/visual.json",
+      "bytes": 2441,
+      "sha256": "4023ebe99d0004012f2a4e66517b010f70ff8e3855fdff410d4a25f21c9a6960"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/40b4784dd16915f5ec18/visual.json",
+      "bytes": 4963,
+      "sha256": "0585affee67f73a3e9d145a26c8ec767afacec16de8159b0b2bb2c74d6e7ddab"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/422f1aaf2b4d87a99653/visual.json",
+      "bytes": 2335,
+      "sha256": "061ac6428c812f6242cae14b2e4ac4f727a9014ed8abc37c3c82cae89c1dd477"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/61798b9a758898c5ff96/visual.json",
+      "bytes": 6175,
+      "sha256": "d817b31ba633915c98589b7308a2f36f318a9c9e034c18b7f85223a1851b3f1d"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/7b7e2f995a123332a302/visual.json",
+      "bytes": 6305,
+      "sha256": "4888334661387a3de0b9f46d3398c3f36012edef6d73c232a44c1e55693c1c49"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/7ff3c69d1bb8a585a4b6/visual.json",
+      "bytes": 5733,
+      "sha256": "24689283156095e7db7f9ae1da8cf6b0f6f6f24dec0c6de6b734248d057f5367"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/aab9d83b1001d347ea95/visual.json",
+      "bytes": 4946,
+      "sha256": "ac121c0e256199e31e3cbc81dfdb8dbfcc3c40ae1afdd41ab5f1cae60d837107"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/b1eb16ae704fe97c82f1/visual.json",
+      "bytes": 3876,
+      "sha256": "76a2ffd59bb33fbe51d1724325ed0a87347bab4105b988b6de21e3dab94dd7cf"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/bd0a71330e1a1dd29340/visual.json",
+      "bytes": 3870,
+      "sha256": "0bdda3198bee4debaa8a198159b8511c4c832d0fdcaa4e860686ac3c162cc324"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/cc00970f5e9e97d54df1/visual.json",
+      "bytes": 3882,
+      "sha256": "dea97b52e8c7ca6baf02a83ccc4092ecec009485701968915c0ada8d8a19a394"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/d1b8f4977e60a498cd15/visual.json",
+      "bytes": 4990,
+      "sha256": "65ddbbe286b683b5166a793d32308cd3c6fadfe27a63e02d0cc7f9203f33380e"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/dfe0d06b1e5a04e9f509/visual.json",
+      "bytes": 4951,
+      "sha256": "4b24cf23048d784a6b70d1234d626f1bc8300d94f09abd56ad8330ba11e107f3"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/5d56d6bd67a23cdfc366/visuals/edde1231a88b51640f4f/visual.json",
+      "bytes": 2413,
+      "sha256": "edb5bb10833eebc6720cc0a8e813a651e6e1b17ba5f76a1a21d700d56c67cba0"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/page.json",
+      "bytes": 749,
+      "sha256": "e417eab1cb787586b9b438122c635e90f11ef3baaee76f8a2edd523d4edceefb"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/016592fb087b58362406/visual.json",
+      "bytes": 3881,
+      "sha256": "5f1fff130e470f2e427a90a36cad074c4095799cba359e62ab600bfb644bd106"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/02775ce50a17c29974b9/visual.json",
+      "bytes": 6998,
+      "sha256": "3441c37782b9c7d81d8b0499569d2592d98261ec9ebeaf8220388addf9431904"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/31a720ebfc7c34da89ad/visual.json",
+      "bytes": 4951,
+      "sha256": "e2005b3e5f1e5c57a23bb2fc2eca8fffbfb7a61206f8c79f6c5f8fd48dfd7526"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/3b8314bb6dc37241dd4b/visual.json",
+      "bytes": 2397,
+      "sha256": "050547bb4c9434a20ddd33a99449df6ba2793cbce1d5e35885faef78cb7dac6f"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/4344a4ae1e009574ce13/visual.json",
+      "bytes": 2441,
+      "sha256": "ab0721adcc597f53c9ac0bb168741a2b130d561580b81bf294a81fc6f06929e7"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/43bd9f6a3affc32bed05/visual.json",
+      "bytes": 3882,
+      "sha256": "1464fc05af28497523b0d116370a128278b80b19d7f0e8aaee28fe341028c8be"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/6a5c1a3bad21e63ff2d9/visual.json",
+      "bytes": 3876,
+      "sha256": "4e3bb9000856906ab5e01453789ad8aa2dbdea8b7afc93d79966947c8e537014"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/989095c060857fb7b85f/visual.json",
+      "bytes": 4942,
+      "sha256": "34291c2afcf974af324b9edc1dfc2616e83ca5b4e02d768f722193ce516dc611"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/b5f9acc09f61c6cfdc16/visual.json",
+      "bytes": 5854,
+      "sha256": "ab264a6df3a08829fbcac2fbeed34dc1a8b20b67cd75af35b0add6f545426c20"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/c4507906b274fbb78871/visual.json",
+      "bytes": 4981,
+      "sha256": "ce0bea1b446de8c26421477419209cabe4d3d9c49405dcd6f990d7bb40a21902"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/d3d255778f29d5bb5bce/visual.json",
+      "bytes": 3870,
+      "sha256": "504c6fa0f8f56853f5166ba814b37a02d9c7c504a615ae4233ac2650b9809c70"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/e56f02124d605fd29be0/visual.json",
+      "bytes": 4937,
+      "sha256": "2e72c457c8a68e30f68fda16657fab460e4cdd4b6bde3856e3d05f1cdfc423c8"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/7b0ac9ef3254a71df2af/visuals/f3426e84434aa8cf8567/visual.json",
+      "bytes": 2339,
+      "sha256": "8683a48089c5c0788b74ba829e6f7e9010beae4a77f50a9d705a482c8125552d"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/page.json",
+      "bytes": 753,
+      "sha256": "c3f56720a1d3d23cc1064abb250ba2da984df2d747dfe22809ecc0bc61c74228"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/04e8963f4d9f0b9787d9/visual.json",
+      "bytes": 3882,
+      "sha256": "bc69e6d5f144d85f55c49c3e92e7b8257cb57174d0d886259807acef2f35337f"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/22ba62fefeab38a373be/visual.json",
+      "bytes": 2441,
+      "sha256": "bec4f5ab33ba547f1bcc6d1c47dff7d1c8915c0d3a41b5accee19848e49af6de"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/44fa13b45dd7e1180833/visual.json",
+      "bytes": 3881,
+      "sha256": "a74f8f288f728b63921d811681803f3928736e416e1ac086899779e4850d7c92"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/536145deeb5767a46b40/visual.json",
+      "bytes": 3870,
+      "sha256": "9d231759a92ee7502a6cb6b4c3060d22b4153206c97edbe174c89439f5152ad1"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/588cf7b860a251449350/visual.json",
+      "bytes": 4966,
+      "sha256": "334f9bcacb206beaed8bc9404addac2d5ee01b528dcf2af52119dd74d3d31b72"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/69dec65a53c2fc49aaf4/visual.json",
+      "bytes": 2403,
+      "sha256": "8be8a79ca859d329668a97118956255524644958c5061a8bf69abcfaf8f471a4"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/87cf54bf07eda869270f/visual.json",
+      "bytes": 2328,
+      "sha256": "c54b811eb925644e7192878ba594aaf5906410d5369ef355f1258a0433c6e758"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/893f68949632932d58b1/visual.json",
+      "bytes": 7005,
+      "sha256": "59671c24882f3917259f35b633a038d7199c37a2dfe1c61e54f6e9ff2326b909"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/a5447758fefe22c716cf/visual.json",
+      "bytes": 4949,
+      "sha256": "c282a3fbdcb0d74dbfbecde170bfc2d2a1f1341e70aca062a100ed54e28c62b9"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/a7f4e47127b8757085c6/visual.json",
+      "bytes": 3876,
+      "sha256": "997ba6a902ac3700b26efb13373a01679790711cc7f6489c6c53f36eadc6e582"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/db6c5c6c8d4a8ee9cbd0/visual.json",
+      "bytes": 6528,
+      "sha256": "3824fe0073b87c087f304c909d94d3e03f9966305d4186a47bd9dd426a4f88f9"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/e67f176fa568af89f1b8/visual.json",
+      "bytes": 4957,
+      "sha256": "ed39480e5bb3ef0698256618c2f78b50bcb6d0f540252efe4b6f25d95f7564fd"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/a3e2b3974ac51a81f146/visuals/e8dd7f1ad323072835d1/visual.json",
+      "bytes": 4951,
+      "sha256": "852d980b8e7829a8d9429eec4064184c84e5f66391da39407742fca4d1b1fd54"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/pages/pages.json",
+      "bytes": 303,
+      "sha256": "61a3874e6018527696d6298cae58f8b889c091fe6c9d65a789b98ffbd8fd5aa8"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/report.json",
+      "bytes": 1379,
+      "sha256": "1fa412138f5fb303c4ac9f375414d32a53d0b2cf9edf9b37301940db0ccc8ba9"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition/version.json",
+      "bytes": 150,
+      "sha256": "0f9f217a60981bf882d7b1963977fc72cc051078df8512b46caa607aff2e5220"
+    },
+    {
+      "path": "powerbi/SalesPerformance.Report/definition.pbir",
+      "bytes": 243,
+      "sha256": "819200546be3c1ac3d1df10278767a789493273bb61c1e30a0ec639a6b642731"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/.platform",
+      "bytes": 308,
+      "sha256": "366aabc57d29768aa67d6548b893da2819c402fc9059a13b794fc9d9e3b132ef"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/database.tmdl",
+      "bytes": 53,
+      "sha256": "bfbecbc0931f2b327d42ca1d4811bf4505a3558073556c430991850ab10d01f4"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/expressions.tmdl",
+      "bytes": 1858,
+      "sha256": "1bed670d4687a96bf2c5f96900b1a755ab3931e0fd3a3e20d309605c714bf734"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/model.tmdl",
+      "bytes": 401,
+      "sha256": "0859d26b1b8d5e2a467a81e49939c9ae6d30f4c0a328ffdb684558918ad2cfeb"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/relationships.tmdl",
+      "bytes": 565,
+      "sha256": "c2002559cbec3ee719ec97df7cd1a4716731b095b1c1e94772676994278348c7"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/tables/DimCategory.tmdl",
+      "bytes": 545,
+      "sha256": "c51a71b1d33c504466e59fd4d60d27ede14db5e95b1bad5c355be0868c482312"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/tables/DimDate.tmdl",
+      "bytes": 3103,
+      "sha256": "d0e0493b97bd156b9f3e18173954286ba7a16893aa5c0e545ba4934a3a2d2d03"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/tables/DimProduct.tmdl",
+      "bytes": 557,
+      "sha256": "9980cbb76501b6b97da215d066b77e42d1973fe4d811a630b233c2ccaf733ccc"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/tables/DimRegion.tmdl",
+      "bytes": 529,
+      "sha256": "3c53058483f92a52e6e449319a7e8f0058d900b0ad8ddcc7b355f6a6a8ee786d"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/tables/DimRep.tmdl",
+      "bytes": 543,
+      "sha256": "8b486aa7b8cc65c8bef22b02ead84c3840120f78bd4d09602ce7497bdb73441b"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition/tables/FactSales.tmdl",
+      "bytes": 7383,
+      "sha256": "420f58b880382715841337bd684a686b201838a1d10a6c09e742cb365c24231f"
+    },
+    {
+      "path": "powerbi/SalesPerformance.SemanticModel/definition.pbism",
+      "bytes": 194,
+      "sha256": "e1efe9b0b2da6fa5e2157d1970e7cd585e698ecf3aeddce362d703ff6700d328"
+    },
+    {
+      "path": "powerbi/SalesPerformance.pbip",
+      "bytes": 283,
+      "sha256": "c159ed51e7aa77fae9065d76cae964cb9ca8dfc220da4621cbfd603a67a3355b"
+    },
+    {
+      "path": "powerbi/Set-DataFolder.ps1",
+      "bytes": 1318,
+      "sha256": "472f26d3e5d30a00d65fa7cce575295025a144423df2cd11fa37f8673d1b3db7"
+    },
+    {
+      "path": "powerbi/TMDL_validation.json",
+      "bytes": 317,
+      "sha256": "c845617e793dea681c770e68f47dca64f095ec239f664ea6c75cc03c0021991e"
+    },
+    {
+      "path": "powerbi/model_inventory.json",
+      "bytes": 3468,
+      "sha256": "aaadd072ac91f58ba45bc08c6ad237d2b2c29ede2259f5cdf9608f195c2bb1d7"
+    },
+    {
+      "path": "powerbi/project_validation.json",
+      "bytes": 1534,
+      "sha256": "61443cff1ded35d0642490ad4241052f28573db13c78978cfcd155d8125e139b"
+    },
+    {
+      "path": "powerbi/verify_project.py",
+      "bytes": 4204,
+      "sha256": "88657ca965a76b9ad6b6f95aaf1a701607021e0106fc9b9ce8955f8babe4128c"
+    },
+    {
+      "path": "sql/queries.sql",
+      "bytes": 2522,
+      "sha256": "9dc9f7062a31ad8c9b5294355d452ee1bc29cbccf36b25c7de869357371774aa"
+    },
+    {
+      "path": "sql/sales.db",
+      "bytes": 94208,
+      "sha256": "611be9322278f65e1299c2b8f243d9791643b20aa01eaa515341abd546dad7cd"
+    },
+    {
+      "path": "sql/schema.sql",
+      "bytes": 1413,
+      "sha256": "dcd7d9012ed4449e4fad39b3c98d8874471306d44dc2a26b0fb89daceee138ac"
+    },
+    {
+      "path": "src/excel/README.txt",
+      "bytes": 588,
+      "sha256": "5c101dbfba77f1836d7ec6a592e459911f6b0ae62a4334f7d4bfa5fa427498c6"
+    },
+    {
+      "path": "src/excel/build_dashboard.mjs",
+      "bytes": 17648,
+      "sha256": "e38ffc4586d01912fbea50f90c8cd2cc1ff1af914e5dff5fbb4d31b3d2545a89"
+    },
+    {
+      "path": "src/excel/validate_dashboard.py",
+      "bytes": 4255,
+      "sha256": "4db8831d311fdbc7c00b49460d3cb781d7a15cde26d6d0e50a8b8e10ae3d1def"
+    },
+    {
+      "path": "tests/run_tests.py",
+      "bytes": 1537,
+      "sha256": "ba2e661a2892474bf57a8ba71509d39196f9a1e57826ab2232b34dad6c96df00"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "bytes": 6084,
+      "sha256": "a405c13078adba64801d042bb1282cf7625ac9c812c535ef6cdc54d4defd114c"
+    },
+    {
+      "path": "tests/test_results.json",
+      "bytes": 2284,
+      "sha256": "26f68619a4e68537c7ebb700efac85f3be826a76636396f4e178ebb4fd98f725"
+    },
+    {
+      "path": "tests/test_results.txt",
+      "bytes": 2155,
+      "sha256": "be81bbc48087ef2e0b247dc72de7004656adcb186d2a953b972b6b2c21e4e0a2"
+    }
+  ]
+}

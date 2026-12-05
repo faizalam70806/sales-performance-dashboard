@@ -1,0 +1,24 @@
+FINAL LOCAL ACCEPTANCE CHECKLIST - LEARNER TO COMPLETE
+Tester: __________________  Date: __________  Computer: ______________
+Excel version: __________________  Power BI version: _________________
+
+[ ] Excel opens without a repair prompt; every tab is readable.
+[ ] Baseline revenue 112,403,305.67, target 112,509,362.47, units 14,570.
+[ ] Dashboard Region=East gives revenue 21,187,319.46; then restore All.
+[ ] Region/category/date changes update the four dashboard charts.
+[ ] Pivot refresh succeeds; double-click a value opens contributing records.
+[ ] Power BI DataFolder is set to the extracted data directory.
+[ ] Power BI Refresh loads six tables and five active relationships.
+[ ] Power BI baseline values match Excel; all four pages render correctly.
+[ ] Month->Date, Region->Rep and Category->Product drill paths work.
+[ ] Filters restrict record-detail rows; clear slicers on every report page.
+[ ] Review the assumptions (currency, target grain, discount and April).
+[ ] Add mentor name; confirm academic-year label and submission date.
+[ ] Review AI disclosure, understand the work and sign ethics personally.
+[ ] Rehearse a 1-2 minute demo or record native interaction if required.
+
+Observed Excel filter response: ______ seconds
+Observed Power BI refresh: ______ seconds
+Observed Power BI filter response: ______ seconds
+Issues / resolution: ________________________________________________
+These measurements have not been filled in or invented on your behalf.

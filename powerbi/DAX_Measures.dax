@@ -1,0 +1,79 @@
+// Reference measures already installed in FactSales.
+// Each block can also be entered via New measure in Power BI.
+// CU = unspecified currency units. Target assumed additive per row.
+
+// Reported revenue from source; currency unit unspecified (CU).
+Total Revenue =
+    SUM(FactSales[Revenue])
+
+// Assumes the supplied target is additive at source-row grain; confirm with mentor.
+Total Target =
+    SUM(FactSales[Target])
+
+// Positive means revenue exceeds the supplied target.
+Revenue Variance =
+    [Total Revenue] - [Total Target]
+
+// Ratio of summed revenue to summed target, never average row attainment.
+Target Attainment % =
+    DIVIDE([Total Revenue], [Total Target])
+
+// Total units in the current filter context.
+Units Sold =
+    SUM(FactSales[Units Sold])
+
+// Source sales records, not distinct orders; no order ID is supplied.
+Sales Records =
+    COUNTROWS(FactSales)
+
+// Unweighted mean of recorded percentage points, divided by 100 for display.
+Average Discount % =
+    DIVIDE(AVERAGE(FactSales[Discount Pct]), 100)
+
+// Recorded discount weighted by supplied revenue; descriptive only.
+Revenue Weighted Discount % =
+    DIVIDE(SUMX(FactSales, FactSales[Revenue] * FactSales[Discount Pct]), [Total Revenue] * 100)
+
+// Revenue/units, not an unweighted average of unit price.
+Revenue per Unit =
+    DIVIDE([Total Revenue], [Units Sold])
+
+// Share within the selected category and product population, preserving date, rep and region filters.
+Revenue Share % =
+    DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALLSELECTED(DimCategory[Category]), ALLSELECTED(DimProduct[Product ID])))
+
+// Dense revenue rank over selected reps, retaining other filters.
+Rep Revenue Rank =
+    RANKX(ALLSELECTED(DimRep[Sales Rep]), [Total Revenue], , DESC, DENSE)
+
+// Count of rows with revenue at least target; relies on row-level target assumption.
+Records at or Above Target =
+    COUNTROWS(FILTER(FactSales, FactSales[Revenue] >= FactSales[Target]))
+
+// Share of source records meeting target; different from aggregate attainment.
+Record Target Hit Rate % =
+    DIVIDE([Records at or Above Target], [Sales Records])
+
+// First source date in current filter context.
+First Sale Date =
+    MIN(FactSales[Date])
+
+// Last source date in current filter context.
+Last Sale Date =
+    MAX(FactSales[Date])
+
+// Distinct dates with recorded sales; not total calendar days.
+Observed Sales Days =
+    DISTINCTCOUNT(FactSales[Date])
+
+// Distinct products in the current context.
+Products Sold =
+    DISTINCTCOUNT(FactSales[Product ID])
+
+// Distinct anonymized rep IDs with records in current context.
+Active Reps =
+    DISTINCTCOUNT(FactSales[Sales Rep])
+
+// Expected 0 for this input. Revenue matches units times price; do not subtract discount again.
+Revenue Reconciliation Difference =
+    SUMX(FactSales, FactSales[Revenue] - FactSales[Units Sold] * FactSales[Unit Price])

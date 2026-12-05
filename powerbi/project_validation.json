@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "scope": "Offline structural checks and source reconciliation; not Power BI runtime validation",
+  "checks": [
+    {
+      "check": "Field bindings resolve against delivered TMDL",
+      "status": "PASS",
+      "detail": {
+        "references_checked": 75,
+        "errors": []
+      }
+    },
+    {
+      "check": "Visuals fit page canvas",
+      "status": "PASS",
+      "detail": {
+        "pages": 4,
+        "visuals": 53,
+        "overflow": []
+      }
+    },
+    {
+      "check": "Six tables and 19 explicit measures",
+      "status": "PASS",
+      "detail": {
+        "table_count": 6,
+        "measure_count": 19
+      }
+    },
+    {
+      "check": "Source baseline reconciles",
+      "status": "PASS",
+      "detail": {
+        "records": 500,
+        "revenue": "112403305.67",
+        "target": "112509362.47",
+        "units": 14570
+      }
+    },
+    {
+      "check": "Revenue equals units times price per row",
+      "status": "PASS",
+      "detail": "Discount is intentionally not deducted again."
+    },
+    {
+      "check": "Rep IDs are already anonymized",
+      "status": "PASS",
+      "detail": "No personal rep names in supplied data."
+    },
+    {
+      "check": "Independent dimensions have valid nonblank keys",
+      "status": "PASS",
+      "detail": {
+        "date": 100,
+        "region": 5,
+        "sales_rep": 20,
+        "product_id": 50,
+        "category": 4
+      }
+    }
+  ],
+  "native_power_bi_desktop": "NOT RUN - Windows desktop is unavailable in the build environment"
+}

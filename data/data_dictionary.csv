@@ -1,0 +1,11 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description,unit,validation_and_notes
+date,date,2024-01-01,2024-01-01,2024-01-01,No,Calendar date assigned to the sales record.,YYYY-MM-DD,Valid ISO date; observed 2024-01-01 to 2024-04-09.
+region,text,Central,Central,East,No,Sales region of this record.,label,"One of Central, East, North, South, West; not a fixed attribute of a representative."
+sales_rep,text,REP11,REP06,REP08,No,Supplied representative code (REP01–REP20).,anonymised identifier,Anonymous code retained; the same rep may appear in several regions.
+product_id,text,P036,P013,P001,No,Supplied product identifier (P001–P050); no product names supplied.,identifier,Preserve as text. Most IDs appear in several categories; no one-to-one category map is inferred.
+category,text,FMCG,Furniture,Electronics,No,Category label attached to the record.,label,"Apparel, Electronics, FMCG, Furniture; record-level category."
+units_sold,integer,9,6,15,No,Non-negative quantity recorded for the sale.,units,Integer >= 0; source range 1–66.
+unit_price,"decimal(18,2)",11117.16,12007.17,12971.99,No,Supplied per-unit amount.,CU per unit,Non-negative; currency and tax/discount treatment unspecified. Revenue equals this amount times quantity.
+revenue,"decimal(18,2)",100054.44,72043.02,194579.85,No,Canonical supplied sales amount used for all headline KPIs.,CU,Non-negative; equals units_sold × unit_price in all 500 rows. Do not apply discount_pct again.
+target,"decimal(18,2)",93720.49,79128.35,187402.65,No,Supplied comparison amount; assumed additive at source-record level.,CU,Non-negative. No target schedule or period key supplied; confirm business grain. Zero total target yields undefined attainment.
+discount_pct,"decimal(5,1)",15.9,8.5,4.9,No,"Supplied discount descriptor: 15.9 means 15.9%, not 0.159%.",percentage points,0–100; observed 0–24.9. Relationship to price/revenue not documented; descriptive use only.

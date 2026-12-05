@@ -1,0 +1,103 @@
+/// Continuous calendar for all years touched by source; use fact coverage measures to identify partial periods.
+table DimDate
+	lineageTag: 622354de-15e0-5b1f-8712-c3c58f5fc1bb
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd MMM yyyy
+		lineageTag: 8922c1e9-6f2f-5818-95be-35065c40b28f
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f4ce0d7e-cd30-53ab-8cc4-ba5831f41032
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Quarter No'
+		dataType: int64
+		isHidden
+		lineageTag: d0c1b9ef-2c5c-5002-9dc8-3c3ff2520905
+		summarizeBy: none
+		sourceColumn: Quarter No
+
+	column Quarter
+		dataType: string
+		lineageTag: db3b1f62-c0ff-5798-afa1-bd8d53dc3247
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: 'Quarter No'
+
+	column 'Month No'
+		dataType: int64
+		isHidden
+		lineageTag: 542246ea-5149-523f-9f6b-458329d382b8
+		summarizeBy: none
+		sourceColumn: Month No
+
+	column Month
+		dataType: string
+		lineageTag: 18fa59c4-1fd0-53f1-9383-45cfd3791724
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month No'
+
+	column 'Year Month'
+		dataType: string
+		lineageTag: f3f6140d-b114-58d8-84ba-3e36fd4b52d4
+		summarizeBy: none
+		sourceColumn: Year Month
+		sortByColumn: 'Year Month Sort'
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: MMM yyyy
+		lineageTag: e47d8ccb-c586-52c2-b923-fae7fd9405f0
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	column 'Year Month Sort'
+		dataType: int64
+		isHidden
+		lineageTag: 8f532271-f128-5a26-88f6-726c485704d7
+		summarizeBy: none
+		sourceColumn: Year Month Sort
+
+	hierarchy Calendar
+
+		level Year
+			column: Year
+
+		level Quarter
+			column: Quarter
+
+		level Month
+			column: Month
+
+		level Date
+			column: Date
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    SourceDates = SalesSource[date],
+				    FirstDate = Date.StartOfYear(List.Min(SourceDates)),
+				    LastDate = Date.EndOfYear(List.Max(SourceDates)),
+				    Calendar = Table.FromList(List.Dates(FirstDate, Duration.Days(LastDate-FirstDate)+1, #duration(1,0,0,0)), Splitter.SplitByNothing(), {"Date"}),
+				    Typed = Table.TransformColumnTypes(Calendar, {{"Date", type date}}),
+				    AddYear = Table.AddColumn(Typed, "Year", each Date.Year([Date]), Int64.Type),
+				    AddQuarterNo = Table.AddColumn(AddYear, "Quarter No", each Date.QuarterOfYear([Date]), Int64.Type),
+				    AddQuarter = Table.AddColumn(AddQuarterNo, "Quarter", each "Q" & Text.From([Quarter No]), type text),
+				    AddMonthNo = Table.AddColumn(AddQuarter, "Month No", each Date.Month([Date]), Int64.Type),
+				    AddMonth = Table.AddColumn(AddMonthNo, "Month", each Date.ToText([Date], "MMM", "en-US"), type text),
+				    AddYearMonth = Table.AddColumn(AddMonth, "Year Month", each Date.ToText([Date], "yyyy-MM", "en-US"), type text),
+				    AddMonthStart = Table.AddColumn(AddYearMonth, "Month Start", each Date.StartOfMonth([Date]), type date),
+				    AddYearMonthSort = Table.AddColumn(AddMonthStart, "Year Month Sort", each [Year]*100+[Month No], Int64.Type)
+				in
+				    AddYearMonthSort
+

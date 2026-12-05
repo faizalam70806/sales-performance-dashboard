@@ -1,0 +1,11 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description_fill_in
+date,object/numeric,2024-01-01,2024-01-01,2024-01-01,No,date — [Learner to fill in description]
+region,object/numeric,Central,Central,East,No,region — [Learner to fill in description]
+sales_rep,object/numeric,REP11,REP06,REP08,No,sales_rep — [Learner to fill in description]
+product_id,object/numeric,P036,P013,P001,No,product_id — [Learner to fill in description]
+category,object/numeric,FMCG,Furniture,Electronics,No,category — [Learner to fill in description]
+units_sold,object/numeric,9,6,15,No,units_sold — [Learner to fill in description]
+unit_price,object/numeric,11117.16,12007.17,12971.99,No,unit_price — [Learner to fill in description]
+revenue,object/numeric,100054.44,72043.02,194579.85,No,revenue — [Learner to fill in description]
+target,object/numeric,93720.49,79128.35,187402.65,No,target — [Learner to fill in description]
+discount_pct,object/numeric,15.9,8.5,4.9,No,discount_pct — [Learner to fill in description]

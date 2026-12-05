@@ -1,0 +1,21 @@
+table DimRep
+	lineageTag: ebeb7708-5a24-54ee-89cc-93150e62769e
+
+	column 'Sales Rep'
+		dataType: string
+		isKey
+		lineageTag: 94a36ef8-4df5-548f-8657-620238d4bbeb
+		summarizeBy: none
+		sourceColumn: Sales Rep
+
+	partition DimRep = m
+		mode: import
+		source =
+				let
+				    Source = Table.SelectColumns(SalesSource, {"sales_rep"}),
+				    Unique = Table.Distinct(Source),
+				    Renamed = Table.RenameColumns(Unique, {{"sales_rep", "Sales Rep"}}),
+				    Sorted = Table.Sort(Renamed, {{"Sales Rep", Order.Ascending}})
+				in
+				    Sorted
+

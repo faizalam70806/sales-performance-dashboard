@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-label="Sales Performance">
+<rect width="1200" height="156" rx="12" fill="#101b2b"/>
+<path d="M36 24V132" stroke="#cf9a61" stroke-width="2"/>
+<text x="60" y="67" fill="#f2dfc1" font-family="Georgia, 'Palatino Linotype', serif" font-size="47">Sales Performance</text>
+<text x="62" y="112" fill="#a9bdd1" font-family="Georgia, serif" font-size="21" letter-spacing="3">EXCEL  /  POWER BI  /  PYTHON  /  SQL</text>
+<path d="M1110 28l14 16-14 16-14-16z" fill="none" stroke="#cf9a61"/>
+</svg>

@@ -1,0 +1,21 @@
+table DimRegion
+	lineageTag: 52f72f4c-790a-51ba-a226-f5a0c8b8f810
+
+	column Region
+		dataType: string
+		isKey
+		lineageTag: 28093c84-9d41-5040-8b6f-b3750493e96b
+		summarizeBy: none
+		sourceColumn: Region
+
+	partition DimRegion = m
+		mode: import
+		source =
+				let
+				    Source = Table.SelectColumns(SalesSource, {"region"}),
+				    Unique = Table.Distinct(Source),
+				    Renamed = Table.RenameColumns(Unique, {{"region", "Region"}}),
+				    Sorted = Table.Sort(Renamed, {{"Region", Order.Ascending}})
+				in
+				    Sorted
+

@@ -1,0 +1,20 @@
+test_aggregate_ratio_not_unweighted_average (test_analysis.SalesAcceptanceTests.test_aggregate_ratio_not_unweighted_average) ... ok
+test_chart_files_are_valid_high_resolution_images (test_analysis.SalesAcceptanceTests.test_chart_files_are_valid_high_resolution_images) ... ok
+test_cleaned_idempotence (test_analysis.SalesAcceptanceTests.test_cleaned_idempotence) ... ok
+test_dictionary_covers_all_columns_without_placeholders (test_analysis.SalesAcceptanceTests.test_dictionary_covers_all_columns_without_placeholders) ... ok
+test_discount_does_not_change_canonical_revenue (test_analysis.SalesAcceptanceTests.test_discount_does_not_change_canonical_revenue) ... ok
+test_exact_decimal_controls_from_original_csv (test_analysis.SalesAcceptanceTests.test_exact_decimal_controls_from_original_csv) ... ok
+test_group_totals_reconcile_in_every_slice (test_analysis.SalesAcceptanceTests.test_group_totals_reconcile_in_every_slice) ... ok
+test_invalid_inputs_are_rejected (test_analysis.SalesAcceptanceTests.test_invalid_inputs_are_rejected) ... ok
+test_missing_schema_and_empty_inputs_are_rejected (test_analysis.SalesAcceptanceTests.test_missing_schema_and_empty_inputs_are_rejected) ... ok
+test_no_missing_duplicate_or_invalid_values (test_analysis.SalesAcceptanceTests.test_no_missing_duplicate_or_invalid_values) ... ok
+test_period_coverage_including_leap_day_and_partial_april (test_analysis.SalesAcceptanceTests.test_period_coverage_including_leap_day_and_partial_april) ... ok
+test_preserve_many_category_and_many_region_relationships (test_analysis.SalesAcceptanceTests.test_preserve_many_category_and_many_region_relationships) ... ok
+test_source_and_cleaned_preserve_every_value (test_analysis.SalesAcceptanceTests.test_source_and_cleaned_preserve_every_value) ... ok
+test_sql_matches_independent_source_controls_and_regions (test_analysis.SalesAcceptanceTests.test_sql_matches_independent_source_controls_and_regions) ... ok
+test_zero_target_is_undefined_attainment (test_analysis.SalesAcceptanceTests.test_zero_target_is_undefined_attainment) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.100s
+
+OK

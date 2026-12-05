@@ -1,0 +1,20 @@
+relationship c86a67c9-ec4d-5540-9e45-0df2844bb9da
+	fromColumn: FactSales.Date
+	toColumn: DimDate.Date
+
+relationship 5d934825-b93c-53d4-8a40-53ba89a82d40
+	fromColumn: FactSales.Region
+	toColumn: DimRegion.Region
+
+relationship 3761f41b-eed8-533d-90f0-80561e7fcfc7
+	fromColumn: FactSales.'Sales Rep'
+	toColumn: DimRep.'Sales Rep'
+
+relationship d4e54b01-52c6-529a-b50d-5c53e1b42a2e
+	fromColumn: FactSales.'Product ID'
+	toColumn: DimProduct.'Product ID'
+
+relationship 976d7153-e47d-511e-be32-5cdd6a181b13
+	fromColumn: FactSales.Category
+	toColumn: DimCategory.Category
+

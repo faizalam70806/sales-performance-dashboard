@@ -1,0 +1,17 @@
+The source snapshot was copied without modification from the user-supplied
+Desktop/dataset.csv. The original Project_Brief.docx describes a Sales Performance
+Dashboard with Excel & Power BI (Project 36). No extra rows were generated.
+
+source_dataset.csv retains the supplied data. dataset.csv is the parsed and
+validated ten-column version. Both contain 500 rows and the same cell values.
+The completed data_dictionary.csv replaces the learner-fill-in descriptions from
+the supplied data_dictionary.csv while preserving coverage of all ten fields.
+
+All representative labels were already REP codes; no real representative names
+or reidentification key were provided or created. The assignment's institutional
+branding does not establish that these records are live HCLTech commercial data.
+Currency, provenance/synthetic status and target allocation grain are unverified.
+
+SHA-256 fingerprints are recorded in analysis/validation_report.json. This is a
+local educational project, and no source data was uploaded or publicly published
+by the analysis pipeline.

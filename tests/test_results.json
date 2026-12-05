@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "tests_run": 15,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.385,
+  "cases": [
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_aggregate_ratio_not_unweighted_average",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_chart_files_are_valid_high_resolution_images",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_cleaned_idempotence",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_dictionary_covers_all_columns_without_placeholders",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_discount_does_not_change_canonical_revenue",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_exact_decimal_controls_from_original_csv",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_group_totals_reconcile_in_every_slice",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_invalid_inputs_are_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_missing_schema_and_empty_inputs_are_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_no_missing_duplicate_or_invalid_values",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_period_coverage_including_leap_day_and_partial_april",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_preserve_many_category_and_many_region_relationships",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_source_and_cleaned_preserve_every_value",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_sql_matches_independent_source_controls_and_regions",
+      "status": "PASS"
+    },
+    {
+      "test": "test_analysis.SalesAcceptanceTests.test_zero_target_is_undefined_attainment",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Python pipeline, supplied/cleaned dataset, SQLite output, chart assets. Does not certify Power BI Desktop or Excel native rendering."
+}

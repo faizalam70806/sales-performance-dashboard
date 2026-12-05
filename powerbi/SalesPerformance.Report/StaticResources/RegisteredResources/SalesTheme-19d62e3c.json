@@ -1,0 +1,26 @@
+{
+  "name": "SalesTheme-19d62e3c.json",
+  "dataColors": [
+    "#1479B8",
+    "#8DB5C8",
+    "#0E8A78",
+    "#D78543",
+    "#6559A6"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17324D",
+  "tableAccent": "#1479B8",
+  "good": "#0E8A78",
+  "neutral": "#D78543",
+  "bad": "#C84640",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#17324D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#50677C"
+    }
+  }
+}

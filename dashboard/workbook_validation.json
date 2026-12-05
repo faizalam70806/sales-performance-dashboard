@@ -1,0 +1,203 @@
+{
+  "status": "passed",
+  "expected": {
+    "revenue": 112403305.67,
+    "target": 112509362.47,
+    "units": 14570,
+    "records": 500,
+    "discount": 0.12137799999999999
+  },
+  "dashboard": {
+    "revenue": {
+      "expected": 112403305.67,
+      "saved": 112403305.67000005
+    },
+    "target": {
+      "expected": 112509362.47,
+      "saved": 112509362.47000007
+    },
+    "units": {
+      "expected": 14570,
+      "saved": 14570
+    },
+    "records": {
+      "expected": 500,
+      "saved": 500
+    },
+    "discount": {
+      "expected": 0.12137799999999999,
+      "saved": 0.12137799999999987
+    }
+  },
+  "pivot_tables": [
+    {
+      "part": "xl/pivotTables/pivotTable.xml",
+      "name": "ByRegion",
+      "cacheId": "1",
+      "location": {
+        "ref": "B9:E16",
+        "firstHeaderRow": "1",
+        "firstDataRow": "2",
+        "firstDataCol": "1"
+      },
+      "dataFields": [
+        {
+          "name": "Revenue (CU)",
+          "fld": "7",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Target (CU)",
+          "fld": "8",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Units",
+          "fld": "5",
+          "subtotal": "sum",
+          "numFmtId": "201"
+        }
+      ]
+    },
+    {
+      "part": "xl/pivotTables/pivotTable2.xml",
+      "name": "ByCategory",
+      "cacheId": "1",
+      "location": {
+        "ref": "H9:K15",
+        "firstHeaderRow": "1",
+        "firstDataRow": "2",
+        "firstDataCol": "1"
+      },
+      "dataFields": [
+        {
+          "name": "Revenue (CU)",
+          "fld": "7",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Target (CU)",
+          "fld": "8",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Units",
+          "fld": "5",
+          "subtotal": "sum",
+          "numFmtId": "201"
+        }
+      ]
+    },
+    {
+      "part": "xl/pivotTables/pivotTable3.xml",
+      "name": "ByMonth",
+      "cacheId": "1",
+      "location": {
+        "ref": "B23:E29",
+        "firstHeaderRow": "1",
+        "firstDataRow": "2",
+        "firstDataCol": "1"
+      },
+      "dataFields": [
+        {
+          "name": "Revenue (CU)",
+          "fld": "7",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Target (CU)",
+          "fld": "8",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Units",
+          "fld": "5",
+          "subtotal": "sum",
+          "numFmtId": "201"
+        }
+      ]
+    },
+    {
+      "part": "xl/pivotTables/pivotTable4.xml",
+      "name": "ByRep",
+      "cacheId": "1",
+      "location": {
+        "ref": "H23:K45",
+        "firstHeaderRow": "1",
+        "firstDataRow": "2",
+        "firstDataCol": "1"
+      },
+      "dataFields": [
+        {
+          "name": "Revenue (CU)",
+          "fld": "7",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Target (CU)",
+          "fld": "8",
+          "subtotal": "sum",
+          "numFmtId": "202"
+        },
+        {
+          "name": "Units",
+          "fld": "5",
+          "subtotal": "sum",
+          "numFmtId": "201"
+        }
+      ]
+    }
+  ],
+  "cache_definitions": 1,
+  "cache_record_parts": 1,
+  "charts": [
+    {
+      "part": "xl/drawings/charts/chart1.xml",
+      "references": [
+        "'Analysis'!$B$20:$B$24",
+        "'Analysis'!$C$20:$C$24",
+        "'Analysis'!$B$20:$B$24",
+        "'Analysis'!$D$20:$D$24"
+      ]
+    },
+    {
+      "part": "xl/drawings/charts/chart2.xml",
+      "references": [
+        "'Analysis'!$B$30:$B$34",
+        "'Analysis'!$C$30:$C$34"
+      ]
+    },
+    {
+      "part": "xl/drawings/charts/chart3.xml",
+      "references": [
+        "'Analysis'!$B$40:$B$43",
+        "'Analysis'!$C$40:$C$43",
+        "'Analysis'!$B$40:$B$43",
+        "'Analysis'!$D$40:$D$43"
+      ]
+    },
+    {
+      "part": "xl/drawings/charts/chart4.xml",
+      "references": [
+        "'Dashboard'!$P$6:$P$15",
+        "'Dashboard'!$Q$6:$Q$15"
+      ]
+    }
+  ],
+  "checks": [
+    "all 500 source revenue values and representative IDs preserved",
+    "no saved cell errors",
+    "four native PivotTables and their cached records",
+    "four native chart bindings",
+    "Dashboard formulas link Analysis",
+    "typed dates and frozen source headers"
+  ],
+  "limitation": "Native Microsoft Excel execution is not available in this Linux environment."
+}

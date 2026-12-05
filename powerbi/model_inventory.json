@@ -1,0 +1,141 @@
+{
+  "tables": {
+    "FactSales": {
+      "columns": [
+        "Source Row ID",
+        "Date",
+        "Region",
+        "Sales Rep",
+        "Product ID",
+        "Category",
+        "Units Sold",
+        "Unit Price",
+        "Revenue",
+        "Target",
+        "Discount Pct"
+      ],
+      "measures": [
+        "Total Revenue",
+        "Total Target",
+        "Revenue Variance",
+        "Target Attainment %",
+        "Units Sold",
+        "Sales Records",
+        "Average Discount %",
+        "Revenue Weighted Discount %",
+        "Revenue per Unit",
+        "Revenue Share %",
+        "Rep Revenue Rank",
+        "Records at or Above Target",
+        "Record Target Hit Rate %",
+        "First Sale Date",
+        "Last Sale Date",
+        "Observed Sales Days",
+        "Products Sold",
+        "Active Reps",
+        "Revenue Reconciliation Difference"
+      ]
+    },
+    "DimDate": {
+      "columns": [
+        "Date",
+        "Year",
+        "Quarter No",
+        "Quarter",
+        "Month No",
+        "Month",
+        "Year Month",
+        "Month Start",
+        "Year Month Sort"
+      ],
+      "measures": []
+    },
+    "DimRegion": {
+      "columns": [
+        "Region"
+      ],
+      "measures": []
+    },
+    "DimRep": {
+      "columns": [
+        "Sales Rep"
+      ],
+      "measures": []
+    },
+    "DimProduct": {
+      "columns": [
+        "Product ID"
+      ],
+      "measures": []
+    },
+    "DimCategory": {
+      "columns": [
+        "Category"
+      ],
+      "measures": []
+    }
+  },
+  "relationships": [
+    {
+      "name": "c86a67c9-ec4d-5540-9e45-0df2844bb9da",
+      "fromTable": "FactSales",
+      "fromColumn": "Date",
+      "toTable": "DimDate",
+      "toColumn": "Date",
+      "crossFilteringBehavior": "oneDirection",
+      "fromCardinality": "many",
+      "toCardinality": "one",
+      "isActive": true
+    },
+    {
+      "name": "5d934825-b93c-53d4-8a40-53ba89a82d40",
+      "fromTable": "FactSales",
+      "fromColumn": "Region",
+      "toTable": "DimRegion",
+      "toColumn": "Region",
+      "crossFilteringBehavior": "oneDirection",
+      "fromCardinality": "many",
+      "toCardinality": "one",
+      "isActive": true
+    },
+    {
+      "name": "3761f41b-eed8-533d-90f0-80561e7fcfc7",
+      "fromTable": "FactSales",
+      "fromColumn": "Sales Rep",
+      "toTable": "DimRep",
+      "toColumn": "Sales Rep",
+      "crossFilteringBehavior": "oneDirection",
+      "fromCardinality": "many",
+      "toCardinality": "one",
+      "isActive": true
+    },
+    {
+      "name": "d4e54b01-52c6-529a-b50d-5c53e1b42a2e",
+      "fromTable": "FactSales",
+      "fromColumn": "Product ID",
+      "toTable": "DimProduct",
+      "toColumn": "Product ID",
+      "crossFilteringBehavior": "oneDirection",
+      "fromCardinality": "many",
+      "toCardinality": "one",
+      "isActive": true
+    },
+    {
+      "name": "976d7153-e47d-511e-be32-5cdd6a181b13",
+      "fromTable": "FactSales",
+      "fromColumn": "Category",
+      "toTable": "DimCategory",
+      "toColumn": "Category",
+      "crossFilteringBehavior": "oneDirection",
+      "fromCardinality": "many",
+      "toCardinality": "one",
+      "isActive": true
+    }
+  ],
+  "page_count": 4,
+  "visual_count": 53,
+  "model_grain": "One supplied sales record, synthetic Source Row ID",
+  "target_assumption": "Additive per row; unverified business grain",
+  "currency": "CU (currency unspecified)",
+  "discount_rule": "Recorded percentage points; never subtract from revenue again"
+}

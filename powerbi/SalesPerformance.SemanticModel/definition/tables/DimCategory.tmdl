@@ -1,0 +1,21 @@
+table DimCategory
+	lineageTag: 50f222c5-60ed-5dfb-ada1-608d6d5cd3c8
+
+	column Category
+		dataType: string
+		isKey
+		lineageTag: 32640cdd-c765-5404-9210-66cba4af28e7
+		summarizeBy: none
+		sourceColumn: Category
+
+	partition DimCategory = m
+		mode: import
+		source =
+				let
+				    Source = Table.SelectColumns(SalesSource, {"category"}),
+				    Unique = Table.Distinct(Source),
+				    Renamed = Table.RenameColumns(Unique, {{"category", "Category"}}),
+				    Sorted = Table.Sort(Renamed, {{"Category", Order.Ascending}})
+				in
+				    Sorted
+

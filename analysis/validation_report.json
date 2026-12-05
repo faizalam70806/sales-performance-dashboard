@@ -1,0 +1,22 @@
+{
+  "dataset_validation": "PASS",
+  "sql_reconciliation": {
+    "row_count": 500,
+    "revenue": 112403305.67,
+    "target": 112509362.47,
+    "units_sold": 14570,
+    "status": "PASS"
+  },
+  "charts_generated": 6,
+  "rows_preserved": true,
+  "source_sha256": "464a6340940e11cb02ed1cafe6fcc43a2f5c59fef2fa37f983dc61d1fae5a2fb",
+  "cleaned_sha256": "93eb67b7e3e78874db7cdb70f37ae7748cffde3c283c74ada657001fa6677b87",
+  "elapsed_seconds": 0.3927,
+  "business_assumptions_require_confirmation": [
+    "currency",
+    "target grain",
+    "revenue/discount treatment",
+    "product/category mapping"
+  ],
+  "note": "Execution time measures this local rebuild, not a Power BI or Excel refresh benchmark."
+}

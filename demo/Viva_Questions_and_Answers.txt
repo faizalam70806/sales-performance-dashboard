@@ -1,0 +1,64 @@
+VIVA PREPARATION
+1. What problem does the project solve?
+It turns a flat sales file into consistent revenue, target, mix and rep views.
+
+2. What is the grain of the dataset?
+One supplied sales observation per row. There is no order/invoice ID, so I do
+not claim 500 distinct orders. Targets are assumed additive at that row grain.
+
+3. How is attainment calculated?
+SUM(revenue)/SUM(target), not the mean of individual row ratios. Unequal
+targets make the unweighted mean misleading. Zero target means undefined.
+
+4. Why not deduct discounts from revenue?
+Every source row already satisfies revenue=units*unit_price. The source does
+not clarify discount semantics, so changing recorded revenue would invent a rule.
+
+5. What cleaning was required?
+Type and schema validation, canonical dates/text, numeric domain checks and a
+complete dictionary. There were no nulls or exact duplicates to remove.
+
+6. Why separate category and product dimensions?
+49 of 50 product IDs occur in multiple categories. A fixed category lookup
+would override observed assignments. Likewise all reps occur in multiple regions.
+
+7. What is a star model here?
+FactSales holds observations; five dimensions (date, region, rep, product,
+category) filter facts using active one-to-many, single-direction relationships.
+
+8. What is DAX filter context?
+The active filters from slicers, visual axes and relationships restrict the
+rows over which a measure is evaluated. Revenue and target share that context.
+
+9. Why use DIVIDE?
+It handles a zero denominator and returns blank by default, preserving an
+undefined attainment instead of fabricating zero performance.
+
+10. How do Excel and Power BI differ?
+Excel uses transparent formulas and PivotTables; Power BI uses a reusable
+semantic model, DAX measures and cross-filtered report pages. Both share CSV data.
+
+11. What are the most important findings?
+Revenue 112,403,305.67 CU; attainment 99.9057%; South revenue 25.94M;
+East shortfall 266,619.93 CU; Furniture revenue share 27.87%.
+
+12. Can April be described as a sales decline?
+Not from the full-month comparison: April has only 1-9 April. Use matched dates
+or more data before making a change claim.
+
+13. Did discounts cause higher sales?
+No causal design exists. The observed discount-units correlation is near zero
+(r about 0.00736); this sample association is not a causal conclusion.
+
+14. How was correctness tested?
+CSV Decimal controls, SQLite reconciliation, edge-case tests, group sums,
+workbook formula/filter tests, pivot/chart checks and Power BI metadata schemas.
+Native Power BI DAX/M and Desktop rendering still require the local checklist.
+
+15. What ethical steps were taken?
+Rep codes stay anonymous, no identity mapping is invented, source permissions
+need confirmation, and AI assistance is explicitly disclosed. I sign personally.
+
+16. What would improve a production version?
+Confirmed currency, target grain and discount definitions; transaction IDs;
+governed product/territory masters; more historical data and authorised refresh.

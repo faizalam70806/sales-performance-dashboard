@@ -1,0 +1,60 @@
+SALES PERFORMANCE DASHBOARD WITH EXCEL & POWER BI
+Faiz Alam | Roll 2300321540081 | ABESEC | Fourth Year
+Requested submission date: 5 December 2027
+
+QUICK START
+1. Extract this entire folder. Do not open the Power BI project inside the ZIP.
+2. Open dashboard/Sales_Performance_Dashboard.xlsx in desktop Excel.
+   Dashboard filters: I5 = Region, L5 = Category, I7/L7 = dates.
+   Pivots contains four native PivotTables. Double-click a value for detail.
+3. Read powerbi/README.md. Configure DataFolder with Set-DataFolder.ps1
+   or its documented manual alternative, open SalesPerformance.pbip and Refresh.
+   A PBIX can be saved from Power BI Desktop after successful native checks.
+4. Read the 10-page report PDF or editable DOCX in documentation/.
+5. Review the completed synopsis and sign the ethical declaration yourself.
+6. Play demo/Project_Demo_90_seconds.mp4; read Demo_Script.txt for a live demo.
+
+BASELINE CONTROLS, ALL FILTERS CLEAR
+Records 500; revenue 112,403,305.67 CU; targets 112,509,362.47 CU;
+variance -106,056.80 CU; attainment 99.905735%; units sold 14,570.
+Currency was not supplied. Targets are assumed additive per row.
+Revenue is used as supplied; do not deduct the recorded discount again.
+Coverage is 1 January to 9 April 2024. April is a partial month.
+
+REBUILD THE ANALYSIS (Python 3.12)
+From this project folder:
+  python -m pip install -r analysis/requirements.txt
+  python analysis/analyze.py
+  python analysis/build_notebook.py
+  python tests/run_tests.py
+The workbook and Power BI sources do not automatically update when Python runs.
+Refresh/rebuild them separately as described in their guides.
+
+CONTENTS
+dashboard/       Excel workbook, guide and validation evidence
+powerbi/         Four-page PBIP, model, DAX, M queries and setup instructions
+analysis/        Executed notebook, Python scripts, six charts and summaries
+data/            Source copy, cleaned CSV, enriched CSV and complete dictionaries
+sql/             SQLite database, schema and analysis queries
+tests/           15 automated tests and their results
+documentation/   Report, synopsis, ethics declaration and A3 poster
+demo/            90-second captioned MP4, live-demo script and viva questions
+src/excel/       Excel authoring and validation source
+original_files/  Original brief, unfilled template and original dictionary
+
+WHAT IS VERIFIED
+All 15 analysis acceptance tests passed. CSV and SQLite totals reconcile.
+The workbook has four native PivotTables and four formula-bound charts;
+input-change and region-filter tests passed in the authoring engine.
+Workbook views were rendered with bundled LibreOffice for visual inspection.
+Microsoft schema validation and model metadata round-trip checks passed for
+Power BI. These do not execute DAX/M or certify Power BI Desktop rendering.
+The report is 10 pages; the video is 90 seconds, 720p, captioned, without audio.
+The video uses exported snapshots, not a native application screen recording.
+
+BEFORE SUBMISSION
+Complete Native_App_Checklist.txt, add your mentor name, personally review and
+sign the ethical declaration, and confirm the supplied 2025-26 academic-year
+label with your mentor. The fourth-year label and 5 December 2027 submission
+date follow your instructions. No mentor approval or learner signature is
+invented. AI assistance is disclosed in the report and synopsis.

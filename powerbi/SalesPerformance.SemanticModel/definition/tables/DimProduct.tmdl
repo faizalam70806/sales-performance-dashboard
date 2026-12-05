@@ -1,0 +1,21 @@
+table DimProduct
+	lineageTag: bd366668-98a3-50a3-a1c7-2b7eb7bfc701
+
+	column 'Product ID'
+		dataType: string
+		isKey
+		lineageTag: bba77cb8-b1d3-5191-ab94-c6259cbb187a
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	partition DimProduct = m
+		mode: import
+		source =
+				let
+				    Source = Table.SelectColumns(SalesSource, {"product_id"}),
+				    Unique = Table.Distinct(Source),
+				    Renamed = Table.RenameColumns(Unique, {{"product_id", "Product ID"}}),
+				    Sorted = Table.Sort(Renamed, {{"Product ID", Order.Ascending}})
+				in
+				    Sorted
+

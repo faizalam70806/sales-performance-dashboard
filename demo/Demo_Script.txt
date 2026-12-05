@@ -1,0 +1,40 @@
+90-SECOND LIVE DEMO SCRIPT
+Preparation: Open Excel and Power BI, refresh beforehand, reset all filters.
+Have the project folder and report available. Practise until you can explain
+the calculations without reading every line.
+
+0-12 seconds - Introduction
+"I am Faiz Alam from ABESEC. My project is Sales Performance Dashboard with
+Excel and Power BI. It analyses 500 supplied sales records across five regions."
+
+12-30 seconds - Excel overview
+Show Dashboard. "Revenue is 112.40 million currency units, against 112.51
+million in row targets. Overall attainment is 99.91 percent. The source does
+not identify a currency, so I have not assumed rupees or dollars."
+
+30-45 seconds - Filter and detail
+Select East in Dashboard I5. "The region filter updates the KPIs and charts.
+East revenue is 21.19 million. I can inspect the observations behind a summary."
+Restore All; go to Pivots and double-click the East revenue value. Close the
+new detail sheet without saving if it is just a demonstration.
+
+45-65 seconds - Power BI
+Show Executive Overview, then Region and Rep. Apply a region slicer and
+expand Region to Rep. "The model keeps rep, region, product and category
+dimensions separate because the source assignments vary across records."
+If Power BI has not yet passed its native checks, do not claim a live demo;
+use the supplied captioned walkthrough and explain the remaining check.
+
+65-80 seconds - Findings and caution
+Show the monthly view. "South has the most revenue. East has the largest
+target shortfall. April contains only nine days, so I do not compare it as a
+complete month. Supplied revenue is preserved without deducting discount again."
+
+80-90 seconds - Validation
+"The package includes six EDA charts, SQL reconciliation and 15 passing
+automated tests. AI assistance is disclosed. I can trace the results to the
+cleaned CSV and explain the assumptions."
+
+The included MP4 is a separate 90-second, captioned snapshot walkthrough with
+no audio. It does not claim that native Excel or Power BI interactions were
+recorded in this build environment. Use your own voice for a narrated demo.
