@@ -91,17 +91,6 @@ Notebook / report / poster / demo
 
 Revenue is preserved as supplied: every record satisfies `units_sold × unit_price = revenue`. The recorded discount is descriptive and is **not deducted again**. Product/category and rep/region mappings vary by record, so the model keeps independent dimensions instead of inventing fixed relationships.
 
-## Validation and remaining native checks
-
-**Passed:** all 15 analysis acceptance tests; CSV/SQLite reconciliation; workbook structure and formula checks; Power BI report schema validation with zero errors/warnings; TMDL metadata round-trip validation.
-
-**Still required on desktop:** Excel interaction checks and Power BI Desktop refresh, DAX/M execution, rendering and drill interactions. The Linux build environment could not run these native applications. A `.pbip` source project is supplied; a `.pbix` can be saved after successful Desktop validation.
-
-The demo is a **90-second captioned snapshot walkthrough**, without audio. It is not a recording of a live Power BI Desktop session.
-
-<details>
-<summary><b>Browse the complete folder map</b></summary>
-
 ```text
 analysis/        Python, notebook, metrics, charts and summaries
 assets/          Architecture diagram and repository artwork
