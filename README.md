@@ -1,9 +1,16 @@
-<p align="center">
-  <img src="assets/project-title.svg" width="100%" alt="Sales Performance — Excel, Power BI, Python and SQL" />
-</p>
+# Sales Performance Dashboard
 
-<p align="center"><b>A complete sales analytics project by Faiz Alam</b><br>
-<sub>HCLTech Career Shaper assignment · ABESEC · Fourth Year</sub></p>
+500 sales records turned into an Excel dashboard, a Power BI model, a Python analysis and a SQLite database.
+
+![Revenue by region against target. South leads with 25.94 million, East is furthest below its target, and the total reaches 99.91 percent of target](assets/revenue-by-region.png)
+
+**Result:** revenue reached 99.91% of target. South brought in the most, and East fell short by the most. All 15 acceptance tests pass for the data, the Python analysis and the database. The Excel workbook and the Power BI report have not been tested in Excel or Power BI Desktop yet.
+
+```bash
+python -m pip install -r analysis/requirements.txt && python tests/run_tests.py
+```
+
+You need Python 3.12. This is my HCLTech Career Shaper assignment, fourth year at ABESEC.
 
 <p align="center">
   <a href="dashboard/Sales_Performance_Dashboard.xlsx"><b>Excel dashboard</b></a> &nbsp; · &nbsp;
@@ -12,7 +19,7 @@
   <a href="demo/Project_Demo_90_seconds.mp4"><b>90-second demo</b></a>
 </p>
 
-Turn 500 sales records into a clear view of revenue, targets, regional performance and product mix. This repository includes the dashboards, reproducible analysis, source data, SQL database and academic submission documents.
+This repository includes the dashboards, reproducible analysis, source data, SQL database and academic submission documents.
 
 <a href="dashboard/Sales_Performance_Dashboard.xlsx"><img src="dashboard/Dashboard_Preview.png" width="100%" alt="Excel dashboard preview with revenue and target KPIs, filters, monthly trends, regional performance and category breakdown" /></a>
 

@@ -11,6 +11,11 @@
       "sha256": "5739c042ad1820ac7be7159f5cc100550784ab343e08c54abbe50a744eb0d9aa"
     },
     {
+      "path": ".github/social-preview.png",
+      "bytes": 58602,
+      "sha256": "d5a9cff860ed19f43bd0a7e3d8769e5f52599ae0362ed441366d0cd40633c1b6"
+    },
+    {
       "path": "MANIFEST.json",
       "bytes": 30820,
       "sha256": "a3257c73c68622914fdda27c20222bfc425d46c7f3c978e2cc502f9ec7cc0a7d"
@@ -22,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7766,
-      "sha256": "b4ac8ab1891b152a9da8fb57e213dd324f6f685d551a9c452c748efb1f47e682"
+      "bytes": 7407,
+      "sha256": "5cf17bb404c50a8c5e20cedb6b18e24e48456f0f301c2123faf96c817d18aa0c"
     },
     {
       "path": "START_HERE.txt",
@@ -154,6 +159,16 @@
       "path": "assets/project-title.svg",
       "bytes": 591,
       "sha256": "b042a6b1df9e8a5a505ff647ec99ebc23aff10192399c95a9be7bee4a0610065"
+    },
+    {
+      "path": "assets/revenue-by-region.png",
+      "bytes": 116435,
+      "sha256": "3eeeb674516acafd140d711ef75706d2277e183aecd23aab44ccf87ae93023a8"
+    },
+    {
+      "path": "assets/revenue-by-region.svg",
+      "bytes": 4176,
+      "sha256": "41e9225b702d798daad26b817a43c9e8ba7efdab1941660ea968d5c6c981f597"
     },
     {
       "path": "dashboard/Dashboard_Preview.png",
